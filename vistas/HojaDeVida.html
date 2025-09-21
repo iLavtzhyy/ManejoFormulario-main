@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hoja de Vida</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../Index.html">Ir Al Inicio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1>hoja de Vida</h1>
+
+    <form action="#" method="post">
+        <div>
+            <label for="nombre">Nombre y Apellido:</label><br />
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre completo" maxlength="50" minlength="3" required />
+            <br><br>
+
+            <label for="email">Correo Electrónico:</label><br />
+            <input type="email" id="email" name="email" placeholder="Ingrese su correo" required />
+            <br><br>
+
+            <label for="telefono">Teléfono:</label><br />
+            <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono" pattern="09[0-9]{8}" required />
+
+            <br><br>
+
+            <label for="direccion">Dirección:</label><br />
+            <input type="text" id="direccion" name="direccion" placeholder="Ingrese su dirección" maxlength="100" />
+            <br><br>
+
+            <label for="educacion">Ingrese educacion</label><br />
+            <textarea id="educacion" name="educacion" rows="4" cols="50" required></textarea>
+            <br><br>
+
+            <label for="experiencia">Experiencia Laboral:</label><br />
+            <textarea id="experiencia" name="experiencia" rows="4" cols="50" placeholder="Describa su experiencia laboral" required></textarea>
+            <br><br>
+
+            <label for="habilidades">Habilidades:</label><br />
+            <textarea id="habilidades" name="habilidades" rows="3" cols="50" placeholder="Menciona tus destrezas laborales" required></textarea>
+            <br><br>
+
+            <input type="submit" value="Enviar Hoja de Vida" />
+        </div>
+    </form>
+
+    <br>
+
+</body>
+</html>
